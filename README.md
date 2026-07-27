@@ -19,3 +19,6 @@ Guillermo Saldaña Suárez is a Full-Stack Software Engineer with over 5 years o
 - ⚡ Fun fact: I love work with people smarter and better than me
 
 ---
+<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=GuillermoSaSu&show_icons=true&locale=en&layout=compact" alt="GuillermoSaSu" /></p>
+
+<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=GuillermoSaSu&show_icons=true&locale=en" alt="GuillermoSaSu" /></p>
