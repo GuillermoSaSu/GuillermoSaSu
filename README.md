@@ -20,6 +20,23 @@ Guillermo Saldaña Suárez is a Full-Stack Software Engineer with over 5 years o
 
 ---
 
+<p align="center">
+  <a href="https://github-stats-extended.vercel.app/api?username=GuillermoSaSu&rank_icon=github&include_all_commits=true&theme=radical">
+    <img src="https://github-stats-extended.vercel.app/api?username=GuillermoSaSu&rank_icon=github&include_all_commits=true&theme=radical" alt="GitHub Stats" align="middle" />
+  </a>
+  <a href="https://github-stats-extended.vercel.app/api/top-langs?username=GuillermoSaSu&layout=donut-vertical&langs_count=20&theme=radical">
+    <img src="https://github-stats-extended.vercel.app/api/top-langs?username=GuillermoSaSu&layout=donut-vertical&langs_count=20&theme=radical" alt="Most Used Languages" align="middle" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://git.io/streak-stats">
+    <img src="https://streak.skiddle.my.id?user=GuillermoSaSu&theme=dracula" alt="GitHub Streak"align="middle" />
+  </a>
+</p>
+
+---
+
 <h3 align="center">Languages and Tools</h3>
 
 <h4 align="center">Programming Languages</h4>
@@ -67,9 +84,3 @@ Guillermo Saldaña Suárez is a Full-Stack Software Engineer with over 5 years o
   <img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="arduino" width="40" height="40" />
   <img src="https://www.chartjs.org/media/logo-title.svg" alt="chartjs" width="40" height="40" />
 </p>
-
-
----
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=GuillermoSaSu&show_icons=true&locale=en&layout=compact" alt="GuillermoSaSu" /></p>
-
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=GuillermoSaSu&show_icons=true&locale=en" alt="GuillermoSaSu" /></p>
