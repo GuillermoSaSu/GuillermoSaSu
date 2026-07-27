@@ -1,16 +1,75 @@
-## Hi there 👋
+<h3 align="center">👋 Hi there, I'm Guillermo Saldaña Suárez</h3>
 
-<!--
-**GuillermoSaSu/GuillermoSaSu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <a href="https://linkedin.com/in/guillermo-saldaña-suárez-ba97b9166">LinkedIn</a> •
+  <a href="https://github.com/GuillermoSaSu">GitHub</a>
+</p>
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Guillermo Saldaña Suárez is a Full-Stack Software Engineer with over 5 years of experience in delivering scalable web applications. He has a proven ability to work in distributed systems and microservices architectures, with a strong focus on performance, maintainability, and clean code practices. Passionate about continuous improvement and building reliable software at scale, he thrives in collaborative Agile environments.
+
+---
+
+- 🔭 Currently working as **Full-Stack Software Engineer** at **Accelya**
+- 🌱 Learning: **SpringBoot**
+- 💬 Ask me about: **Full-Stack Development, Microservices, Agile Methodologies**
+- 📍 Based in: **Burgos, 09002**
+- 📫 Reach me: [guillermosasu99@gmail.com](mailto:guillermosasu99@gmail.com)
+- ⚡ Fun fact: I love work with people smarter and better than me
+
+---
+
+<h3 align="center">Languages and Tools</h3>
+
+<h4 align="center">Programming Languages</h4>
+<p align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=cs,java,js,ts,py" alt="Programming Languages" />
+  </a>
+</p>
+
+<h4 align="center">Frontend Development</h4>
+<p align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=angular,bootstrap,css,html" alt="Frontend" />
+  </a>
+</p>
+
+<h4 align="center">Backend Development</h4>
+<p align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=nodejs" alt="Backend" />
+  </a>
+</p>
+
+<h4 align="center">Database</h4>
+<p align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=mongodb,postgres" alt="Database" />
+  </a>
+  <img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" alt="mssql" width="40" height="40" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/oracle/oracle-original.svg" alt="oracle" width="40" height="40" />
+</p>
+
+<h4 align="center">DevOps</h4>
+<p align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=docker,jenkins" alt="DevOps" />
+  </a>
+</p>
+
+<h4 align="center">Other</h4>
+<p align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=git,linux,postman" alt="Other Tools" />
+  </a>
+  <img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="arduino" width="40" height="40" />
+  <img src="https://www.chartjs.org/media/logo-title.svg" alt="chartjs" width="40" height="40" />
+</p>
+
+
+---
+<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=GuillermoSaSu&show_icons=true&locale=en&layout=compact" alt="GuillermoSaSu" /></p>
+
+<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=GuillermoSaSu&show_icons=true&locale=en" alt="GuillermoSaSu" /></p>
