@@ -12,7 +12,7 @@ Guillermo Saldaña Suárez is a Full-Stack Software Engineer with over 5 years o
 ---
 
 - 🔭 Currently working as **Full-Stack Software Engineer** at **Accelya**
-- 🌱 Learning: **SpringBoot**
+- 🌱 Learning: **SpringBoot** , **LLMs**
 - 💬 Ask me about: **Full-Stack Development, Microservices, Agile Methodologies**
 - 📍 Based in: **Burgos, 09002**
 - 📫 Reach me: [guillermosasu99@gmail.com](mailto:guillermosasu99@gmail.com)
